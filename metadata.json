@@ -1,0 +1,6 @@
+{
+  "name": "Glass Rubik's Cube 3D",
+  "description": "A 3D Rubik's Cube WebGL animation built with Three.js, featuring liquid transparent physical glass rendering, speedcuber first-person solve choreography, and pristine restoration showcase of Ponyo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
